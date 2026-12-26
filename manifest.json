@@ -1,0 +1,13 @@
+{
+	"name": "set",
+	"dependencies": {
+		"array_utility": {
+			"url": "https://github.com/JohnnyHowe/godot-array-utility",
+			"revision": null
+		},
+		"gdscript-script-test-runner": {
+			"url": "https://github.com/JohnnyHowe/gdscript-script-test-runner.git",
+			"revision": null
+		}
+	}
+}
